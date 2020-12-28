@@ -8,6 +8,6 @@ composer require hermajan/fazette
 
 It has few modules:
 
-* [Fa macro](fa.md)
-* [Bootstrap renderer](bootstrap.md)
-* [Forms](forms.md)
+* [Fa macro](fa)
+* [Bootstrap renderer](bootstrap)
+* [Forms](forms)
