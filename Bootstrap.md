@@ -1,7 +1,3 @@
----
-pageClass: fazette
----
-
 # Bootstrap renderer
 
 This is an implementation of [form renderer](https://doc.nette.org/en/2.4/form-rendering#toc-default-renderer) in [Nette Forms](https://doc.nette.org/en/2.4/forms) for framework [Bootstrap](https://getbootstrap.com). It is available for version 3 and 4.
