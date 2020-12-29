@@ -24,6 +24,6 @@ For example rendering icon [fa-car](https://fontawesome.com/icons/car?style=soli
 * `{fa car}` for Font Awesome 4
 * `{fa s, car}` for Font Awesome 5
 
-Macro renders this: <img src="https://raw.githubusercontent.com/wiki/hermajan/fazette/car.svg" style="height:20px" alt="Car">
+Macro renders this: <img src="https://raw.githubusercontent.com/wiki/hermajan/fazette/car.svg" height="20" alt="Car">
 
 You can use some more arguments, just look for [examples in tests](https://github.com/hermajan/fazette/tree/master/tests/latte/fa).
