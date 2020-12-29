@@ -18,17 +18,3 @@ $form->setRenderer(new \Fazette\Renderers\Bootstrap3);
 // for Bootstrap 4
 $form->setRenderer(new \Fazette\Renderers\Bootstrap4);
 ```
-
-## Examples
-
-::: details Example of form with Bootstrap renderer
-<iframe src="https://docs.hermajan.net/vendor/hermajan/fazette/tests/renderers/BootstrapTest.php" frameborder="0" style="width:100%;height:1000px;"></iframe>
-:::
-
-::: details Example of form with Bootstrap 3 renderer
-<iframe src="https://docs.hermajan.net/vendor/hermajan/fazette/tests/renderers/Bootstrap3Test.php" frameborder="0" style="width:100%;height:1000px;"></iframe>
-:::
-
-::: details Example of form with Bootstrap 4 renderer
-<iframe src="https://docs.hermajan.net/vendor/hermajan/fazette/tests/renderers/Bootstrap4Test.php" frameborder="0" style="width:100%;height:1000px;"></iframe>
-:::
