@@ -1,4 +1,3 @@
-# Fa macro
 This macro is for template engine [Latte](https://latte.nette.org/) and it can render [Font Awesome](https://fontawesome.com/) icon.
 
 ## Installation
