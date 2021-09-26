@@ -1,4 +1,4 @@
-<p id="perex">Implementation of <a href="https://doc.nette.org/en/2.4/form-rendering#toc-default-renderer">form renderer</a> in <a href="https://doc.nette.org/en/2.4/forms">Nette Forms</a> for framework <a href="https://getbootstrap.com">Bootstrap</a>.</p>
+<p id="wiki-perex">Implementation of <a href="https://doc.nette.org/en/2.4/form-rendering#toc-default-renderer">form renderer</a> in <a href="https://doc.nette.org/en/2.4/forms">Nette Forms</a> for framework <a href="https://getbootstrap.com">Bootstrap</a>.</p>
 
 It is available for Bootstrap version 3 and 4.
 
