@@ -1,4 +1,4 @@
-This macro is for template engine [Latte](https://latte.nette.org/) and it can render [Font Awesome](https://fontawesome.com/) icon.
+<p id="wiki-perex">Macro for template engine <a href="https://latte.nette.org/">Latte</a> which can render <a href="https://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icon.</p>
 
 ## Installation
 * If you use [Nette](https://nette.org/), add to `config.neon` this:
