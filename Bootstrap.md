@@ -1,6 +1,9 @@
-# Bootstrap renderer
+<div class="jumbotron jumbotron-header">
+	<h1 class="page-header display-3">Bootstrap renderer</h1>
+	<p>Implementation of <a href="https://doc.nette.org/en/2.4/form-rendering#toc-default-renderer">form renderer</a> in <a href="https://doc.nette.org/en/2.4/forms">Nette Forms</a> for framework <a href="https://getbootstrap.com">Bootstrap</a>.</p>
+</div>
 
-This is an implementation of [form renderer](https://doc.nette.org/en/2.4/form-rendering#toc-default-renderer) in [Nette Forms](https://doc.nette.org/en/2.4/forms) for framework [Bootstrap](https://getbootstrap.com). It is available for version 3 and 4.
+It is available for Bootstrap version 3 and 4.
 
 ## Usage
 When you creating new form set it like this:
