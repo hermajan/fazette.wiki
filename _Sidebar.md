@@ -1,6 +1,6 @@
-Forms
+## Forms
 * [Bootstrap renderer](https://github.com/hermajan/fazette/wiki/Bootstrap-renderer)
 * [Controls](https://github.com/hermajan/fazette/wiki/Controls)
 
-Latte
+## Latte
 * [Fa macro](https://github.com/hermajan/fazette/wiki/Fa-macro)
