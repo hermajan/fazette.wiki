@@ -1,3 +1,5 @@
+[Paginator](https://github.com/hermajan/fazette/wiki/Paginator)
+
 ### Forms
 * [Bootstrap renderer](https://github.com/hermajan/fazette/wiki/Bootstrap-renderer)
 * [Controls](https://github.com/hermajan/fazette/wiki/Controls)
