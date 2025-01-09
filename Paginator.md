@@ -34,3 +34,10 @@ $selection->limit($paginator->getItemsPerPage(), $paginator->getOffset());
 // add paginated data to template for rendering
 $this->getTemplate()->items = $selection;
 ```
+
+Add translations of component strings. For example with [Contributte Translation](https://github.com/contributte/translation) in the [configuration](https://github.com/contributte/translation/blob/master/.docs/README.md#configuration) like this:
+```neon
+translation:
+	dirs:
+		- %vendorDir%/hermajan/fazette/src/locale
+```
