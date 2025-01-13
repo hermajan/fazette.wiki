@@ -3,6 +3,9 @@
 ## Usage
 In presenter add component like this:
 ```php
+/** @var \Fazette\Paginator\PaginatorFactory @inject */
+public $paginatorFactory;
+
 protected function createComponentPaginator(): \Fazette\Paginator\PaginatorControl {
 	$paginator = $this->paginatorFactory->create();
 //	$paginator->setTextable(false); // [optional, default=false] for showing text for previous and next page instead of arrows
