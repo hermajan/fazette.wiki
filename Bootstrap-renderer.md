@@ -15,6 +15,9 @@ $form->setRenderer(new \Fazette\Forms\Rendering\Bootstrap);
 // for Bootstrap 3
 $form->setRenderer(new \Fazette\Forms\Rendering\Bootstrap3);
 
+// for Bootstrap 3 horizontal form
+$form->setRenderer(new \Fazette\Forms\Rendering\Bootstrap3Horizontal);
+
 // for Bootstrap 4
 $form->setRenderer(new \Fazette\Forms\Rendering\Bootstrap4);
 
