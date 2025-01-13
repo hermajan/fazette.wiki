@@ -7,7 +7,7 @@ When you creating new form set it like this:
 
 ```php
 <?php
-$form = new \Nette\Forms\Form;
+$form = new \Nette\Application\UI\Form; // or \Nette\Forms\Form if you use standalone forms
 
 // for actual stable version of Bootstrap (currently Bootstrap 5)
 $form->setRenderer(new \Fazette\Forms\Rendering\Bootstrap);
