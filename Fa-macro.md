@@ -2,19 +2,34 @@
 
 ## Installation
 * If you use [Nette](https://nette.org/), add to `config.neon` this:
+
+_For Latte 2 (versions < 1.0):_
 ```neon
 latte:
 	macros:
 		- Fazette\Latte\Fa
 ```
 
+_For Latte 3 (versions >= 1.0):_
+```neon
+latte:
+	extensions:
+		- Fazette\Latte\FaExtension
+```
+
+
 * If you use only [Latte](https://latte.nette.org/), install it like this:
 ```php
 <?php
-$latte = new Latte\Engine;
+$latte = new \Latte\Engine;
+
+// for Latte 2 (versions < 1.0)
 $latte->onCompile[] = function(\Latte\Engine $engine) {
 	\Fazette\Latte\Fa::install($engine->getCompiler());
 };
+
+// for Latte 3 (versions >= 1.0)
+$latte->addExtension(new \Fazette\Latte\FaExtension);
 ```
 
 ## Usage
