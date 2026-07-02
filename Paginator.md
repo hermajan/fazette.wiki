@@ -7,7 +7,7 @@ In presenter add component like this:
 public $paginatorFactory;
 
 protected function createComponentPaginator(): \Fazette\Paginator\PaginatorControl {
-	$paginator = $this->paginatorFactory->create();
+	$paginator = $this->paginatorFactory->create(); // or $this->paginatorFactory->create("simple") for different template
 //	$paginator->setTextable(false); // [optional, default=false] for showing text for previous and next page instead of arrows
 //	$paginator->setTemplateFile(__DIR__."/template.latte"); // [optional, default="default"] for setting custom Latte template
 	return $paginator;
