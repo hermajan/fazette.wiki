@@ -3,7 +3,7 @@
 
 It is available for Bootstrap version [3](https://getbootstrap.com/docs/3.4/css/#forms), [4](https://getbootstrap.com/docs/4.6/components/forms/) and [5](https://getbootstrap.com/docs/5.3/forms/overview/).
 
-## Usage
+## 🕹️ Usage
 When you creating new form set it like this:
 
 ```php
