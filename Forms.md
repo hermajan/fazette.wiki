@@ -1,3 +1,4 @@
+<i id="wiki-icon">🛠️</i>
 <p id="wiki-perex">Utility classes for <a href="https://doc.nette.org/en/forms">Nette Forms</a>.</p>
 
 ## Label
