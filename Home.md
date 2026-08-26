@@ -14,7 +14,7 @@ composer require hermajan/fazette
 
 Explore the documentation for individual modules:
 
-### 📝 [Forms](https://github.com/hermajan/fazette/wiki/Forms)
+### 📋 [Forms](https://github.com/hermajan/fazette/wiki/Forms)
 Utility classes for handling form values and labels.
 * [Forms utilities](https://github.com/hermajan/fazette/wiki/Forms) — `Label` and `Values` helpers.
 * [Bootstrap renderer](https://github.com/hermajan/fazette/wiki/Bootstrap-renderer) — Renderers for Bootstrap 3, 4, and 5.
