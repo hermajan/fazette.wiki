@@ -1,6 +1,7 @@
+<i id="wiki-icon">☕</i>
 <p id="wiki-perex">Macro for template engine <a href="https://latte.nette.org/">Latte</a> which can render <a href="https://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icon.</p>
 
-## Installation
+## ⚙️ Configuration
 * If you use [Nette](https://nette.org/), add to `config.neon` this:
 
 _For Latte 2 (versions < 1.0):_
@@ -32,7 +33,7 @@ $latte->onCompile[] = function(\Latte\Engine $engine) {
 $latte->addExtension(new \Fazette\Latte\FaExtension);
 ```
 
-## Usage
+## 🕹️ Usage
 For example rendering icon [fa-car](https://fontawesome.com/icons/car?style=solid), use:
 
 * `{fa car}` for Font Awesome 4
