@@ -1,6 +1,6 @@
+<i id="wiki-icon">🔢</i>
 <p id="wiki-perex">Control for paginating data using <a href="https://doc.nette.org/en/utils/paginator">Nette Paginator</a>.</p>
 
-## Usage
 In presenter add component like this:
 ```php
 /** @var \Fazette\Paginator\PaginatorFactory @inject */
