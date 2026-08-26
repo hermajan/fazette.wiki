@@ -1,3 +1,4 @@
+<i id="wiki-icon">🅱️</i>
 <p id="wiki-perex">Implementation of <a href="https://doc.nette.org/en/forms/rendering#toc-renderer">form renderer</a> for framework <a href="https://getbootstrap.com">Bootstrap</a>.</p>
 
 It is available for Bootstrap version [3](https://getbootstrap.com/docs/3.4/css/#forms), [4](https://getbootstrap.com/docs/4.6/components/forms/) and [5](https://getbootstrap.com/docs/5.3/forms/overview/).
