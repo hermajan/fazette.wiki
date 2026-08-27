@@ -1,14 +1,7 @@
-<i id="wiki-icon">🏠</i>
-<p id="wiki-perex">Library with extensions for the <a href="https://nette.org/">Nette framework</a>.</p>
+<i id="wiki-icon">🕹️</i>
+<p id="wiki-perex">How to use the project.</p>
 
 It provides utility classes for forms, custom form controls, Bootstrap renderers, a paginator component, and a Latte macro for Font Awesome icons.
-
-## 📥 Installation
-
-It can be installed via [Composer](https://getcomposer.org):
-```bash
-composer require hermajan/fazette
-```
 
 ## 🧩 Modules
 
